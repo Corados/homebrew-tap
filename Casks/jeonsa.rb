@@ -4,11 +4,11 @@ cask "jeonsa" do
 
   url "https://github.com/Corados/jeonsa/releases/download/v#{version}/Jeonsa-macOS-arm64.zip"
   name "Jeonsa"
-  desc "Always-on, on-device transcriber that writes conversations to daily Markdown files"
+  desc "Always-on, on-device transcriber that writes daily Markdown files"
   homepage "https://github.com/Corados/jeonsa"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Jeonsa.app"
 
