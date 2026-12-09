@@ -1,6 +1,6 @@
 cask "jeonsa" do
-  version "0.2.0"
-  sha256 "309e1ab20c41e5e390a19f7fa71401dc6104b7bbc4a093f664754f29fbc0d021"
+  version "0.3.0"
+  sha256 "0ec51243db6b0e5c2292c02e5c41610c037fc5ee3605f6ba9107a74c339938d9"
 
   url "https://github.com/Corados/jeonsa/releases/download/v#{version}/Jeonsa-macOS-arm64.zip"
   name "Jeonsa"
